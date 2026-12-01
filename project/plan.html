@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan My Weekend - Riyadh Weekend Planner</title>
+  <meta name="description" content="Build your Riyadh weekend plan. Choose budget, type, and number of people, and get a suggested Friday and Saturday plan.">
+  <meta name="author" content="Glycee Ann Bullecer Picar">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/project.css">
+  <script src="scripts/project.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Riyadh Weekend Planner</h1>
+    <p>Plan My Weekend</p>
+    <button type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+  </header>
+  <nav id="mainNav">
+    <a href="index.html">Home</a>
+    <a href="places.html">Places to Go</a>
+    <a href="plan.html" class="active">Plan My Weekend</a>
+    <a href="references.html">References</a>
+  </nav>
+  <main>
+    <h2>Build Your Weekend Plan</h2>
+    <p>Fill in this form. Choose your budget, what type you like, and how many people are coming. Your plan will be built below and saved, so you can come back to it later.</p>
+    <form id="planForm" method="get" action="plan.html">
+      <label for="visitorName">Your Name *</label>
+      <input type="text" id="visitorName" name="visitorName" required>
+      <label for="weekendDate">Weekend Date *</label>
+      <input type="date" id="weekendDate" name="weekendDate" required>
+      <label for="groupSize">Number of People / Who is coming? *</label>
+      <select id="groupSize" name="groupSize" required>
+        <option value="" disabled selected>Choose one...</option>
+        <option value="Just me">Just me - 1 person</option>
+        <option value="Couple">Couple - 2 people</option>
+        <option value="Family with kids">Family with kids - 3 to 4 people</option>
+        <option value="Friends">Friends - 3 to 5 people</option>
+        <option value="Large family">Large family - 6 or more people</option>
+      </select>
+      <label for="budget">Budget *</label>
+      <select id="budget" name="budget" required>
+        <option value="" disabled selected>Choose your budget...</option>
+        <option value="Free">Free - 0 SAR</option>
+        <option value="Paid">Paid - I can spend</option>
+      </select>
+      <fieldset>
+        <legend>What type do you enjoy? (Choose at least one)</legend>
+        <label><input type="checkbox" name="interests" value="Park"> Parks and outdoor spots</label>
+        <label><input type="checkbox" name="interests" value="Museum"> Museums and culture</label>
+        <label><input type="checkbox" name="interests" value="Mall"> Malls with play areas</label>
+        <label><input type="checkbox" name="interests" value="Food"> Food and cafes</label>
+        <label><input type="checkbox" name="interests" value="Fun"> Fun and activities</label>
+      </fieldset>
+      <fieldset>
+        <legend>Indoor or Outdoor?</legend>
+        <label><input type="radio" name="indoorOutdoor" value="Indoor"> Indoor - too hot to stay outside</label>
+        <label><input type="radio" name="indoorOutdoor" value="Outdoor"> Outdoor - nice weather</label>
+        <label><input type="radio" name="indoorOutdoor" value="Any" checked> Any - surprise me</label>
+      </fieldset>
+      <label for="notes">Anything else? (Optional)</label>
+      <textarea id="notes" name="notes" rows="4" placeholder="Example: We have two kids and want a free outdoor place on Friday..."></textarea>
+      <input type="submit" value="Build My Weekend Plan" class="btn">
+    </form>
+    <div id="planResult"></div>
+    <div class="saved-box">
+      <h3>Your Saved Plan</h3>
+      <p id="savedPlanText">No saved plan yet. Build one above.</p>
+      <button type="button" id="clearPlanBtn" class="btn">Clear Saved Plan</button>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Riyadh Weekend Planner | Glycee Ann Bullecer Picar</p>
+    <p>Last Modified: <span id="lastModified"></span></p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>

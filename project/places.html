@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Places to Go - Riyadh Weekend Planner</title>
+  <meta name="description" content="Searchable list of real places in Riyadh: parks, museums, malls with play areas, and outdoor spots. Filter by Indoor/Outdoor, Free/Paid, and Area.">
+  <meta name="author" content="Glycee Ann Bullecer Picar">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/project.css">
+  <script src="scripts/project.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Riyadh Weekend Planner</h1>
+    <p>Places to Go in Riyadh</p>
+    <button type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+  </header>
+  <nav id="mainNav">
+    <a href="index.html">Home</a>
+    <a href="places.html" class="active">Places to Go</a>
+    <a href="plan.html">Plan My Weekend</a>
+    <a href="references.html">References</a>
+  </nav>
+  <main>
+    <h2>Find a Place for This Weekend</h2>
+    <p>Use the filters from my site plan: Type, Indoor / Outdoor, Cost (Free / Paid), and Area. Your favorites are saved automatically.</p>
+    <div class="filters">
+      <label for="searchInput">Search:</label>
+      <input type="text" id="searchInput" placeholder="Search parks, museums, malls...">
+      <label for="typeFilter">Type:</label>
+      <select id="typeFilter">
+        <option value="all">All Types</option>
+        <option value="Park">Park</option>
+        <option value="Museum">Museum</option>
+        <option value="Mall">Mall with Play Area</option>
+        <option value="Food">Food</option>
+        <option value="Fun">Fun</option>
+      </select>
+      <label for="indoorFilter">Indoor / Outdoor:</label>
+      <select id="indoorFilter">
+        <option value="all">Indoor or Outdoor</option>
+        <option value="Indoor">Indoor</option>
+        <option value="Outdoor">Outdoor</option>
+      </select>
+      <label for="areaFilter">Area:</label>
+      <select id="areaFilter">
+        <option value="all">All Areas</option>
+        <option value="North Riyadh">North Riyadh</option>
+        <option value="Central Riyadh">Central Riyadh</option>
+        <option value="West Riyadh">West Riyadh</option>
+      </select>
+      <label for="budgetFilter">Cost:</label>
+      <select id="budgetFilter">
+        <option value="all">Free or Paid</option>
+        <option value="Free">Free</option>
+        <option value="Paid">Paid</option>
+      </select>
+      <label><input type="checkbox" id="familyOnly"> Family-friendly only</label>
+      <label><input type="checkbox" id="favoritesOnly"> Favorites only</label>
+    </div>
+    <p id="resultCount"></p>
+    <div class="cards" id="placesContainer"></div>
+    <p id="noResults"></p>
+  </main>
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Riyadh Weekend Planner | Glycee Ann Bullecer Picar</p>
+    <p>Last Modified: <span id="lastModified"></span></p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>

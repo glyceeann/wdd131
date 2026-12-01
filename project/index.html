@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Riyadh Weekend Planner</title>
+  <meta name="description" content="Plan fun, affordable, family-friendly weekends in Riyadh. Find parks, museums, malls with play areas, and outdoor spots, and build your weekend plan.">
+  <meta name="author" content="Glycee Ann Bullecer Picar">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/project.css">
+  <script src="scripts/project.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Riyadh Weekend Planner</h1>
+    <p>A Family Guide to Weekends in Riyadh</p>
+    <button type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰ Menu</button>
+  </header>
+  <nav id="mainNav">
+    <a href="index.html" class="active">Home</a>
+    <a href="places.html">Places to Go</a>
+    <a href="plan.html">Plan My Weekend</a>
+    <a href="references.html">References</a>
+  </nav>
+  <main>
+    <section class="hero">
+      <h2>Make Your Weekend in Riyadh Easy and Fun</h2>
+      <p>Welcome! Not sure where to go this weekend? This site helps families and visitors find family-friendly places, see if they are free or paid, indoor or outdoor, and build a simple plan for Friday and Saturday.</p>
+      <img src="https://images.unsplash.com/photo-1578894381163-e72c17f2d45f?w=1100&q=70&auto=format&fit=crop" alt="Riyadh city skyline at sunset" loading="eager" width="1100" height="360">
+      <br>
+      <a class="btn" href="places.html">Browse Places to Go</a>
+      <a class="btn" href="plan.html">Plan My Weekend</a>
+      <p id="welcomeMessage"></p>
+      <p><strong>Your saved favorites: <span id="favCountHome">0</span></strong> | <a href="places.html">See them in Places to Go</a></p>
+    </section>
+    <h2>Featured Weekend Picks</h2>
+    <p>Three ideas to start your weekend.</p>
+    <div class="cards" id="featuredPlaces"></div>
+    <h2>What Should We Do This Weekend?</h2>
+    <div class="picker-box">
+      <p>Answer 2 quick questions and get a suggestion from the list.</p>
+      <label for="pickerWeather">How is the weather?</label>
+      <select id="pickerWeather">
+        <option value="hot">Too hot - I want indoors</option>
+        <option value="nice">Nice - I want outdoors</option>
+      </select>
+      <label for="pickerBudget">What is your budget?</label>
+      <select id="pickerBudget">
+        <option value="Free">Free</option>
+        <option value="Paid">Paid is okay</option>
+      </select>
+      <button type="button" id="pickerBtn" class="btn">Give Me a Suggestion</button>
+      <p id="pickerResult"></p>
+    </div>
+    <h2>Why Plan With Us? / Quick Tips</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>1. Filter Fast</h3>
+        <p>Filter by Indoor / Outdoor, Free / Paid, and Area. Perfect when you have two kids and only one free Friday.</p>
+      </article>
+      <article class="card">
+        <h3>2. Save Favorites</h3>
+        <p>Tap “Save to Favorites” on places you like. They stay saved even if you refresh the page.</p>
+      </article>
+      <article class="card">
+        <h3>3. Get a Simple Plan</h3>
+        <p>Use Plan My Weekend — choose budget, type, and number of people — and get a Friday and Saturday suggestion.</p>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Riyadh Weekend Planner | Glycee Ann Bullecer Picar</p>
+    <p>Last Modified: <span id="lastModified"></span></p>
+    <p><a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>
